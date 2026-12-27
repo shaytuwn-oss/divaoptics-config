@@ -12,7 +12,7 @@
   "bypass_email_hashes": [],
   "update_title": "تحديث مطلوب",
   "update_message": "يرجى تحديث التطبيق للاستمرار في استخدام أحدث الميزات.",
-  "download_url": "https://github.com/shaytuwn-oss/<repo>/releases/latest",
+  "download_url": "https://github.com/shaytuwn-oss/divaoptics-config/releases/latest",
   "android_download_url": "https://play.google.com/store/apps/details?id=com.divaoptics.app",
   "ios_download_url": "https://apps.apple.com/app/id<id>",
   "announcement": {
