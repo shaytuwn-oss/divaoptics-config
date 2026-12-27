@@ -19,10 +19,10 @@
   "latest_version_code": 1,
   "min_supported_version": "1.0.0",
   "latest_version": "1.0.0",
-  "maintenance": true,
+  "maintenance": false,
   "maintenance_message_ar": "نعمل حالياً على تحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
   "apk_url": "https://github.com/shaytuwn-oss/divaoptics-config/releases/latest",
-  "force_update": true,
+  "force_update": false,
   "announcement": {
     "enabled": false,
     "title": "",
