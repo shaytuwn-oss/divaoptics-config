@@ -20,7 +20,7 @@
   "maintenance": true,
   "maintenance_message_ar": "نعمل حالياً على تحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
   "apk_url": "https://github.com/shaytuwn-oss/divaoptics-config/releases/latest",
-  "force_update": false,
+  "force_update": true,
   "announcement": {
     "enabled": false,
     "title": "",
