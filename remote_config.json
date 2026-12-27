@@ -1,0 +1,25 @@
+{
+  "latest_version_code": 1,
+  "min_version_code": 1,
+  "latest_version": "1.0.0",
+  "min_supported_version": "1.0.0",
+  "force_update": false,
+  "maintenance_mode": false,
+  "maintenance_title": "التطبيق قيد الصيانة",
+  "maintenance_message": "نعمل حالياً على تحسين الأداء وإضافة ميزات جديدة. نعتذر عن الإزعاج.",
+  "maintenance_end_at": "",
+  "bypass_emails": [],
+  "bypass_email_hashes": [],
+  "update_title": "تحديث مطلوب",
+  "update_message": "يرجى تحديث التطبيق للاستمرار في استخدام أحدث الميزات.",
+  "download_url": "https://github.com/shaytuwn-oss/<repo>/releases/latest",
+  "android_download_url": "https://play.google.com/store/apps/details?id=com.divaoptics.app",
+  "ios_download_url": "https://apps.apple.com/app/id<id>",
+  "announcement": {
+    "enabled": false,
+    "title": "",
+    "body": ""
+  },
+  "disabled_features": [],
+  "feature_flags": {}
+}
